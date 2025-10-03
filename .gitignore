@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules
+/client/node_modules
+/Server/node_modules
+
+# Vite build output
+/client/dist
+
+# Environment files
+.env
+/server/.env
+
+# IDE config files
+.idea/
+.vscode/
