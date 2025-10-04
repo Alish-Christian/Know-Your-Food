@@ -1,7 +1,7 @@
 import axios from 'axios';
 // client/src/services/productService.js
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000/api/products/';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/products/';
 
 /**
  * Fetches product data from our backend API by its UPC.
