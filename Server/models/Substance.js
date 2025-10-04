@@ -7,18 +7,15 @@ const substanceSchema = new mongoose.Schema({
     unique: true,
     trim: true,
   },
-  // Alternative names or common misspellings to search for
   aliases: [{
     type: String,
     trim: true
   }],
-  // 'High', 'Medium', 'Low'
   impact_level: {
     type: String,
     required: true,
     enum: ['High', 'Medium', 'Low'],
   },
-  // The number of points to deduct from the base score
   penalty_points: {
     type: Number,
     required: true,
