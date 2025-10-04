@@ -1,6 +1,6 @@
 const axios = require('axios');
 const Product = require('../models/Product');
-const { calculateHealthGrade } = require('../utils/scoreCalculator');
+const { calculateHealthGrade } = require('../utils/scoreCalc');
 
 const getProductByUpc = async (req, res) => {
   const { upc } = req.params;
